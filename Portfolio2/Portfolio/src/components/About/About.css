@@ -1,0 +1,209 @@
+/* #ABOUT{
+    width: 100%;
+    height: 100%;
+    display: flex;
+}
+
+.leftabout{
+    width: 50%;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+
+}
+
+.circle-line{
+     display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.circle{
+    width: 60px;
+    height: 60px;
+    border-radius: 50px;
+    background-color: #7ad7ea;
+    box-shadow: 2px 2px 20px #7ad7ea ;
+   
+
+}
+.line{
+    width: 2px;
+    height: 120px;
+    background-color: aliceblue;
+
+}
+
+
+.aboutdeatils{
+    display: flex;
+    gap: 40px;
+    flex-direction: column;
+
+}
+
+.aboutdeatils ul{
+    list-style: none;
+}
+
+.aboutdeatils h1{
+      background: linear-gradient(to right,rgb(205, 66, 66),white);
+    background-clip: text;
+    color: transparent;
+}
+
+.aboutdeatils li{
+    color: white;
+}
+
+.aboutdeatils span{
+    color:  #7ad7ea;
+}
+
+
+.rightabout{
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+
+
+
+}
+
+@media (max-width:750px) {
+    #ABOUT{
+flex-direction: column;
+    }
+    .leftabout{
+        width: 100%;
+        padding: 10%;
+
+    }
+    .rightabout{
+        width: 100%;
+    }
+} */
+
+
+#ABOUT {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+}
+
+.leftabout {
+  width: 50%;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+}
+
+.circle-line {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.circle {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background-color: #7ad7ea;
+  box-shadow: 2px 2px 20px #7ad7ea;
+}
+
+.line {
+  width: 2px;
+  height: 120px;
+  background-color: aliceblue;
+}
+
+.aboutdeatils {
+  display: flex;
+  gap: 40px;
+  flex-direction: column;
+}
+
+.aboutdeatils ul {
+  list-style: none;
+  padding: 0; /* extra spacing hatane ke liye */
+  margin: 0;
+}
+
+.aboutdeatils h1 {
+  background: linear-gradient(to right, rgb(205, 66, 66), white);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.aboutdeatils li {
+  color: white;
+  line-height: 1.6; /* readability */
+}
+
+.aboutdeatils span {
+  color: #7ad7ea;
+}
+
+.rightabout {
+  display: flex;
+  flex-direction: column;
+  width: 50%;
+  height: 100vh;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 750px) {
+  #ABOUT {
+    flex-direction: column;
+    padding: 20px 10px;
+  }
+
+  .leftabout, 
+  .rightabout {
+    width: 100%;
+    height: auto; /* fixed height hataya */
+    padding: 20px 0;
+  }
+
+  .circle {
+    width: 40px;
+    height: 40px;
+  }
+
+  .line {
+    height: 80px;
+  }
+
+  .aboutdeatils {
+    gap: 20px;
+  }
+
+  .aboutdeatils h1 {
+    font-size: 22px;
+    text-align: center;
+  }
+
+  .aboutdeatils li {
+    font-size: 16px;
+    text-align: center;
+  }
+
+  .rightabout {
+    gap: 15px;
+  }
+}
